@@ -1,10 +1,6 @@
 import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/layout/Header";
-import Footer from "@/components/layout/Footer";
-import NavigateBar from "@/components/layout/NavigateBar";
-import { Analytics } from "@vercel/analytics/next";
 
 const roboto = Roboto({
   variable: "--font-roboto",
@@ -25,11 +21,7 @@ const RootLayout = ({ children }: LayoutProps<"/">) => {
   return (
     <html lang="vi" className={`${roboto.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
-        <Header />
-        <NavigateBar />
         <div className="flex-1 flex flex-col">{children}</div>
-        <Footer />
-        <Analytics />
       </body>
     </html>
   );
