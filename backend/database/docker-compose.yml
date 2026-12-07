@@ -1,0 +1,32 @@
+services:
+  # MongoDB - database chính
+  mongodb:
+    image: mongo:7
+    container_name: gpv-mongodb
+    restart: unless-stopped
+    ports:
+      #27018 vì MongoDB native trên Windows đã chiếm 27017
+      - "27018:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: gpv
+      MONGO_INITDB_ROOT_PASSWORD: gpv123
+    volumes:
+      - gpv_mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Adminer - giao diện web xem database, giống cách bạn dùng cho Postgres
+  adminer:
+    image: adminer:latest
+    container_name: gpv-adminer-mongo
+    restart: unless-stopped
+    ports:
+      - "8081:8080"
+    depends_on:
+      - mongodb
+
+volumes:
+  gpv_mongo_data:

@@ -1,0 +1,10 @@
+{
+  "name": "giaophanvinh",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed"
+  }
+}

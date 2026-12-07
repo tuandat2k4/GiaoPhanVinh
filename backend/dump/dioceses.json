@@ -1,0 +1,149 @@
+[
+    {
+        "id":  1,
+        "name":  "Giáo hạt Vinh",
+        "slug":  "vinh",
+        "image":  "/main-1.webp",
+        "status":  "active"
+    },
+    {
+        "id":  2,
+        "name":  "Giáo hạt Hội Yên",
+        "slug":  "giao-hat-hoi-yen",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  3,
+        "name":  "Giáo hạt Chính tòa Xã Đoài",
+        "slug":  "giao-hat-chinh-toa-xa-doai",
+        "image":  "/tab-1.webp",
+        "status":  "active"
+    },
+    {
+        "id":  4,
+        "name":  "Giáo Hạt Cửa Lò",
+        "slug":  "giao-hat-cua-lo",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  5,
+        "name":  "Giáo hạt Kẻ Dừa",
+        "slug":  "giao-hat-ke-dua",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  6,
+        "name":  "Giáo hạt Đông Tháp",
+        "slug":  "giao-hat-dong-thap",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  7,
+        "name":  "Giáo hạt Bột Đà",
+        "slug":  "giao-hat-bot-da",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  8,
+        "name":  "Giáo hạt Vàng Mai",
+        "slug":  "giao-hat-vang-mai",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  9,
+        "name":  "Giáo hạt Cầu Rầm",
+        "slug":  "giao-hat-cau-ram",
+        "image":  "/main-2.webp",
+        "status":  "active"
+    },
+    {
+        "id":  10,
+        "name":  "Giáo hạt Thuận Nghĩa",
+        "slug":  "giao-hat-thuan-nghia",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  11,
+        "name":  "Giáo hạt Quy Hậu",
+        "slug":  "giao-hat-quy-hau",
+        "image":  "/main-4.webp",
+        "status":  "active"
+    },
+    {
+        "id":  12,
+        "name":  "Giáo hạt Bảo Nham",
+        "slug":  "giao-hat-bao-nham",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  13,
+        "name":  "Giáo hạt Nhân Hòa",
+        "slug":  "giao-hat-nhan-hoa",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  14,
+        "name":  "Giáo hạt Vạn Lộc",
+        "slug":  "giao-hat-van-loc",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  15,
+        "name":  "Giáo hạt Phủ Quỳ",
+        "slug":  "giao-hat-phu-quy",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  16,
+        "name":  "Giáo hạt Trang Nứa",
+        "slug":  "giao-hat-trang-nua",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  17,
+        "name":  "Giáo hạt Dừa Lãng",
+        "slug":  "giao-hat-dua-lang",
+        "image":  "",
+        "status":  "active"
+    },
+    {
+        "id":  18,
+        "name":  "Giáo hạt Đô Lương",
+        "slug":  "do-luong",
+        "image":  "/main-3.webp",
+        "status":  "active"
+    },
+    {
+        "id":  19,
+        "name":  "Giáo hạt Trần Phú",
+        "slug":  "tran-phu",
+        "image":  "/main-5.webp",
+        "status":  "active"
+    },
+    {
+        "id":  20,
+        "name":  "Giáo hạt Con Cuông",
+        "slug":  "con-cuong",
+        "image":  "/tab-2.webp",
+        "status":  "active"
+    },
+    {
+        "id":  21,
+        "name":  "Giáo hạt Hưng Nguyên",
+        "slug":  "hung-nguyen",
+        "image":  "",
+        "status":  "hidden"
+    }
+]
