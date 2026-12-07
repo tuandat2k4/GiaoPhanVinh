@@ -1,3 +1,12 @@
+const API_URL = (
+  process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:4000"
+).replace(/\/$/, "");
+
+const resolveUrl = (path: string) => {
+  if (typeof window !== "undefined") return path;
+  return `${API_URL}${path}`;
+};
+
 const readJson = async (res: Response) => res.json().catch(() => ({}));
 
 let isRefreshing = false;
@@ -14,7 +23,7 @@ const processQueue = (ok: boolean) => {
 
 const refreshToken = async () => {
   try {
-    const res = await fetch("/api/auth/refresh", {
+    const res = await fetch(resolveUrl("/api/auth/refresh"), {
       method: "POST",
       credentials: "include",
     });
@@ -46,7 +55,7 @@ const tryRefresh = async () => {
 
 export async function apiGet<T>(path: string): Promise<T> {
   const send = () =>
-    fetch(path, {
+    fetch(resolveUrl(path), {
       cache: "no-store",
       credentials: "include",
     });
@@ -68,7 +77,7 @@ export async function apiSend<T>(
   body?: unknown,
 ): Promise<T> {
   const send = () =>
-    fetch(path, {
+    fetch(resolveUrl(path), {
       method,
       headers: { "Content-Type": "application/json" },
       credentials: "include",
