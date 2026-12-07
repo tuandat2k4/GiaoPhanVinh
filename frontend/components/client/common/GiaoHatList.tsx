@@ -1,6 +1,6 @@
 import Image, { StaticImageData } from "next/image";
 import Link from "next/link";
-import type { Diocese } from "@/api/dioceses";
+import type { Diocese } from "@/services/api/dioceses";
 
 const GiaoHatList = ({
   giaoHat,

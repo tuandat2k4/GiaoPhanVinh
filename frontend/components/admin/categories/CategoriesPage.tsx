@@ -16,8 +16,8 @@ import ConfirmDialog from "@/components/admin/ui/ConfirmDialog";
 import FilterBar from "@/components/admin/ui/FilterBar";
 import PageHeader from "@/components/admin/ui/PageHeader";
 import StatCard from "@/components/admin/ui/StatCard";
-import { categoriesApi } from "@/api/categories";
-import type { Category } from "@/api/categories";
+import { categoriesApi } from "@/services/api/categories";
+import type { Category } from "@/services/api/categories";
 import type { CategoryRow } from "@/data/admin/categories.data";
 
 import CategoryFormModal from "./CategoryFormModal";
@@ -207,7 +207,6 @@ const CategoriesPage = () => {
         }
       />
 
-      
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <StatCard
           icon={<FaFolderOpen />}
@@ -235,7 +234,6 @@ const CategoriesPage = () => {
         />
       </div>
 
-      
       <div className="mt-5">
         <FilterBar
           title="Tìm kiếm và lọc chuyên mục"
@@ -270,7 +268,6 @@ const CategoriesPage = () => {
         />
       </div>
 
-      
       {selected.size > 0 && (
         <div className="mt-4 flex flex-wrap items-center gap-3 rounded-lg border border-teal-100 bg-admin-teal-soft px-4 py-3">
           <span className="text-sm font-semibold text-admin-teal-dark">
@@ -307,7 +304,6 @@ const CategoriesPage = () => {
         </div>
       )}
 
-      
       {loading ? (
         <p className="mt-4 text-sm text-admin-muted">Đang tải dữ liệu...</p>
       ) : (
@@ -345,7 +341,6 @@ const CategoriesPage = () => {
         />
       )}
 
-      
       <CategoryFormModal
         open={modalOpen}
         editing={editing}
@@ -357,7 +352,6 @@ const CategoriesPage = () => {
         onSave={saveCategory}
       />
 
-      
       <ConfirmDialog
         open={dialog !== null}
         type={dialog?.type ?? "trash"}

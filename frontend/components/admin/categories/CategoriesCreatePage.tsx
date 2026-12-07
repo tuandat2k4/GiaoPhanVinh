@@ -14,7 +14,7 @@ import PageHeader from "@/components/admin/ui/PageHeader";
 import Select from "@/components/admin/ui/Select";
 import Switch from "@/components/admin/ui/Switch";
 import TextInput from "@/components/admin/ui/TextInput";
-import { categoriesApi } from "@/api/categories";
+import { categoriesApi } from "@/services/api/categories";
 import { slugify } from "@/lib/slugify";
 
 import CategoryPreviewModal from "./CategoryPreviewModal";

@@ -6,9 +6,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
 
-import { categoriesApi } from "@/api/categories";
+import { categoriesApi } from "@/services/api/categories";
 import { buildNavigation, type NavItem } from "@/data/client/navigation.data";
-import { diocesesApi } from "@/api/dioceses";
+import { diocesesApi } from "@/services/api/dioceses";
 
 const NavigateBar = () => {
   const [open, setOpen] = useState(false);
@@ -25,11 +25,9 @@ const NavigateBar = () => {
 
   return (
     <>
-      
       <nav className="w-full hidden md:flex flex-row gap-3 items-center bg-[#04696C] text-white font-bold text-sm pl-10 pr-10 md:sticky md:top-0 md:z-50">
         {navigation.map((item) => (
           <div key={item.href} className="relative group">
-            
             <Link
               href={item.href}
               className="flex items-center gap-1 hover:cursor-pointer hover:bg-[#0aa756] hover:text-[#04696C] py-3"
@@ -46,7 +44,6 @@ const NavigateBar = () => {
               )}
             </Link>
 
-            
             {item.subItems && (
               <div className="absolute left-0 top-full hidden group-hover:block bg-white text-black z-50 min-w-max text-sm">
                 {item.subItems.map((subItem) => (
@@ -63,7 +60,6 @@ const NavigateBar = () => {
           </div>
         ))}
 
-        
         <div className="bg-white rounded-xl p-0.5 text-black flex ml-auto">
           <input
             type="text"
@@ -80,10 +76,8 @@ const NavigateBar = () => {
         </div>
       </nav>
 
-      
       <div className="md:hidden w-full bg-white text-[#04696C] sticky top-0 z-50">
         <div className="flex items-center gap-2 px-3 py-2">
-          
           <button
             type="button"
             onClick={() => setOpen(true)}
@@ -92,7 +86,6 @@ const NavigateBar = () => {
             <FaBars size={22} />
           </button>
 
-          
           <div className="flex-1 flex items-center bg-white border border-[#04696C] rounded-xl px-2 py-1 text-black">
             <input
               type="text"
@@ -110,7 +103,6 @@ const NavigateBar = () => {
         </div>
       </div>
 
-      
       {open && (
         <div
           onClick={() => setOpen(false)}
@@ -118,13 +110,11 @@ const NavigateBar = () => {
         />
       )}
 
-      
       <div
         className={`md:hidden fixed top-0 right-0 h-full w-[85%] bg-white z-51 flex flex-col transition-transform duration-300 ${
           open ? "translate-x-0" : "translate-x-full"
         }`}
       >
-        
         <div className="flex items-center justify-between bg-[#04696C] text-white px-4 py-4">
           <span className="font-bold">Danh Mục</span>
           <button
@@ -136,7 +126,6 @@ const NavigateBar = () => {
           </button>
         </div>
 
-        
         <div className="flex-1 overflow-y-auto">
           {navigation
             .filter((item) => item.label !== "HOME")

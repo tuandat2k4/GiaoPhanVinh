@@ -8,7 +8,7 @@ import { FaSpinner } from "react-icons/fa";
 import Button from "@/components/admin/ui/Button";
 import FormField from "@/components/admin/ui/FormField";
 import { useToast } from "@/components/admin/ui/ToastProvider";
-import { authApi } from "@/api/auth";
+import { authApi } from "@/services/api/auth";
 
 import PasswordInput from "./PasswordInput";
 

@@ -14,9 +14,9 @@ import PageHeader from "@/components/admin/ui/PageHeader";
 import RichTextEditor from "@/components/admin/posts/RichTextEditor";
 import Switch from "@/components/admin/ui/Switch";
 import TextInput from "@/components/admin/ui/TextInput";
-import { categoriesApi } from "@/api/categories";
-import type { Category } from "@/api/categories";
-import { postsApi } from "@/api/posts";
+import { categoriesApi } from "@/services/api/categories";
+import type { Category } from "@/services/api/categories";
+import { postsApi } from "@/services/api/posts";
 import { slugify } from "@/lib/slugify";
 import PreviewModal from "./PreviewModal";
 import { useToast } from "../ui/ToastProvider";
@@ -309,7 +309,6 @@ const PostForm = ({ postId }: { postId?: number }) => {
       />
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
-        
         <div className="flex flex-col gap-4">
           <Card className="p-5">
             <h2 className="mb-4 text-base font-bold text-admin-ink">
@@ -406,7 +405,6 @@ const PostForm = ({ postId }: { postId?: number }) => {
           </Card>
         </div>
 
-        
         <div className="flex flex-col gap-4">
           <Card className="p-5">
             <h2 className="mb-4 text-base font-bold text-admin-ink">

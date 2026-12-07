@@ -7,7 +7,7 @@ import Sidebar from "@/components/admin/layout/Sidebar";
 import Topbar from "@/components/admin/layout/Topbar";
 import { AuthProvider } from "@/components/admin/auth/AuthProvider";
 import { ToastProvider } from "@/components/admin/ui/ToastProvider";
-import type { AuthUser } from "@/api/auth";
+import type { AuthUser } from "@/services/api/auth";
 
 const roboto = Roboto({
   variable: "--font-roboto",

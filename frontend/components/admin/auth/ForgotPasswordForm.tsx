@@ -8,7 +8,7 @@ import Button from "@/components/admin/ui/Button";
 import FormField from "@/components/admin/ui/FormField";
 import { useToast } from "@/components/admin/ui/ToastProvider";
 import { emailPattern } from "@/data/admin/auth.data";
-import { authApi } from "@/api/auth";
+import { authApi } from "@/services/api/auth";
 
 const ForgotPasswordForm = () => {
   const toast = useToast();

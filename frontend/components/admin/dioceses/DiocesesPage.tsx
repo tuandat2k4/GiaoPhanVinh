@@ -26,8 +26,8 @@ import StatusBadge from "@/components/admin/ui/StatusBadge";
 import TextInput from "@/components/admin/ui/TextInput";
 import StatCard from "@/components/admin/ui/StatCard";
 
-import { diocesesApi } from "@/api/dioceses";
-import type { Diocese } from "@/api/dioceses";
+import { diocesesApi } from "@/services/api/dioceses";
+import type { Diocese } from "@/services/api/dioceses";
 import { slugify } from "@/lib/slugify";
 import { useToast } from "../ui/ToastProvider";
 
@@ -72,7 +72,6 @@ const DiocesesPage = () => {
     setSearch("");
     setStatus("");
   };
-
 
   const openNew = () => {
     setEditing(null);
@@ -183,7 +182,6 @@ const DiocesesPage = () => {
         }
       />
 
-      
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         {stats.map((s) => (
           <StatCard
@@ -197,7 +195,6 @@ const DiocesesPage = () => {
         ))}
       </div>
 
-      
       <div className="mt-5">
         <FilterBar
           searchFirst
@@ -222,7 +219,6 @@ const DiocesesPage = () => {
         />
       </div>
 
-      
       {loading ? (
         <Card className="mt-4">
           <p className="m-0 text-sm text-admin-muted">Đang tải dữ liệu...</p>
@@ -255,7 +251,6 @@ const DiocesesPage = () => {
               key={d.id}
               className="overflow-hidden rounded-[10px] border border-admin-line bg-white shadow-[0_2px_8px_rgba(25,48,75,0.04)]"
             >
-              
               <div className="relative h-40 bg-admin-bg">
                 {d.image ? (
                   // eslint-disable-next-line @next/next/no-img-element
@@ -270,7 +265,6 @@ const DiocesesPage = () => {
                   </div>
                 )}
 
-                
                 <details className="absolute top-2 right-2">
                   <summary className="grid h-7 w-7 cursor-pointer list-none place-items-center rounded-lg border border-admin-line bg-white text-xs text-gray-600 hover:bg-admin-bg">
                     <FaEllipsisH />
@@ -302,7 +296,6 @@ const DiocesesPage = () => {
                 </details>
               </div>
 
-              
               <div className="p-3">
                 <p
                   className="m-0 truncate text-sm font-bold text-admin-ink"
@@ -323,7 +316,6 @@ const DiocesesPage = () => {
                   )}
                 </div>
 
-                
                 <Button
                   variant="default"
                   className="mt-3 w-full"
@@ -337,7 +329,6 @@ const DiocesesPage = () => {
         </div>
       )}
 
-      
       {open && (
         <div className="fixed inset-0 z-[60] flex items-center justify-center bg-black/50 p-4">
           <div className="w-full max-w-lg overflow-hidden rounded-xl bg-white shadow-xl">
@@ -384,7 +375,6 @@ const DiocesesPage = () => {
         </div>
       )}
 
-      
       <ConfirmDialog
         open={deleteTarget !== null}
         type="deleteDiocese"

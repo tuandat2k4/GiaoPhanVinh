@@ -9,7 +9,7 @@ import Button from "@/components/admin/ui/Button";
 import FormField from "@/components/admin/ui/FormField";
 import { useToast } from "@/components/admin/ui/ToastProvider";
 import { emailPattern, MIN_PASSWORD } from "@/data/admin/auth.data";
-import { authApi } from "@/api/auth";
+import { authApi } from "@/services/api/auth";
 import PasswordInput from "./PasswordInput";
 
 type Errors = {
@@ -81,7 +81,6 @@ const AdminLoginForm = () => {
       </p>
 
       <div className="flex flex-col gap-5">
-        
         <FormField label="Email" required error={errors.email}>
           <input
             id="email"
@@ -110,7 +109,6 @@ const AdminLoginForm = () => {
           />
         </FormField>
 
-        
         <FormField label="Mật khẩu" required error={errors.password}>
           <PasswordInput
             id="password"
@@ -135,7 +133,6 @@ const AdminLoginForm = () => {
         </FormField>
       </div>
 
-      
       <div className="mt-5 flex items-center justify-between gap-3">
         <label className="flex cursor-pointer items-center gap-2 text-sm text-admin-muted">
           <input
@@ -155,7 +152,6 @@ const AdminLoginForm = () => {
         </Link>
       </div>
 
-      
       <Button
         type="submit"
         variant="primary"
@@ -172,7 +168,6 @@ const AdminLoginForm = () => {
         )}
       </Button>
 
-      
       <p className="mt-6 mb-0 text-center text-sm text-admin-muted">
         <Link
           href="/"

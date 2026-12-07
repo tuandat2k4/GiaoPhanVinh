@@ -2,7 +2,7 @@
 
 import { createContext, useCallback, useContext, useMemo } from "react";
 
-import { authApi, type AuthUser } from "@/api/auth";
+import { authApi, type AuthUser } from "@/services/api/auth";
 
 type AuthContextValue = {
   user: AuthUser;

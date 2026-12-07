@@ -8,7 +8,7 @@ import { mucVuPage } from "@/data/client/danh-muc/muc-vu-page.data";
 import { phungVuPage } from "@/data/client/danh-muc/phung-vu-page.data";
 import { suyNiemPage } from "@/data/client/danh-muc/suy-niem-page.data";
 import { mediaPage } from "@/data/client/danh-muc/media-page.data";
-import { diocesesApi } from "@/api/dioceses";
+import { diocesesApi } from "@/services/api/dioceses";
 import logo from "@/public/logo.webp";
 
 export const instant = false;

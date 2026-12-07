@@ -18,8 +18,8 @@ import ConfirmDialog from "@/components/admin/ui/ConfirmDialog";
 import FilterBar from "@/components/admin/ui/FilterBar";
 import PageHeader from "@/components/admin/ui/PageHeader";
 import StatCard from "@/components/admin/ui/StatCard";
-import { categoriesApi } from "@/api/categories";
-import type { CategoryTrash } from "@/api/categories";
+import { categoriesApi } from "@/services/api/categories";
+import type { CategoryTrash } from "@/services/api/categories";
 import { formatDateVN, formatTimeVN } from "@/lib/date";
 
 import CategoryTrashTable from "./CategoryTrashTable";
@@ -188,7 +188,6 @@ const CategoriesTrashPage = () => {
         }
       />
 
-      
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <StatCard
           icon={<FaTrash />}
@@ -216,7 +215,6 @@ const CategoriesTrashPage = () => {
         />
       </div>
 
-      
       <div className="mt-5">
         <FilterBar
           title="Tìm kiếm và lọc chuyên mục"
@@ -263,7 +261,6 @@ const CategoriesTrashPage = () => {
         />
       </div>
 
-      
       <BulkActionBar
         count={selected.size}
         unit="chuyên mục"
@@ -286,7 +283,6 @@ const CategoriesTrashPage = () => {
         ]}
       />
 
-      
       {loading ? (
         <p className="mt-4 text-sm text-admin-muted">Đang tải dữ liệu...</p>
       ) : (

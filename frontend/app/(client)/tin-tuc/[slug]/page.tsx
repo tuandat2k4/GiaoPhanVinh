@@ -5,7 +5,7 @@ import Breadcrumb from "@/components/client/common/Breadcrumb";
 import Sidebar from "@/components/client/common/Sidebar";
 import ArticleList from "@/components/client/tin-tuc/ArticleList";
 import { subPages } from "@/data/client/tin-tuc/sub-pages.data";
-import { diocesesApi } from "@/api/dioceses";
+import { diocesesApi } from "@/services/api/dioceses";
 import logo from "@/public/logo.webp";
 
 export const instant = false;

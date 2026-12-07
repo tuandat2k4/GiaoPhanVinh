@@ -25,9 +25,9 @@ import StatCard from "@/components/admin/ui/StatCard";
 import StatusBadge from "@/components/admin/ui/StatusBadge";
 import TablePagination from "@/components/admin/ui/TablePagination";
 import type { Tone } from "@/components/admin/ui/tone";
-import { postsApi } from "@/api/posts";
-import { categoriesApi } from "@/api/categories";
-import type { Category } from "@/api/categories";
+import { postsApi } from "@/services/api/posts";
+import { categoriesApi } from "@/services/api/categories";
+import type { Category } from "@/services/api/categories";
 import type { PostRow } from "@/data/admin/posts.data";
 import { formatDateVN, formatTimeVN } from "@/lib/date";
 import { useToast } from "../ui/ToastProvider";
@@ -211,7 +211,6 @@ const PostTable = () => {
         }
       />
 
-      
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <StatCard
           icon={<FaFileAlt />}
@@ -239,7 +238,6 @@ const PostTable = () => {
         />
       </div>
 
-      
       <div className="mt-5">
         <FilterBar
           title="Tìm kiếm và lọc bài viết"
@@ -277,7 +275,6 @@ const PostTable = () => {
         />
       </div>
 
-      
       <BulkActionBar
         count={selected.size}
         unit="bài viết"
@@ -304,7 +301,6 @@ const PostTable = () => {
         ]}
       />
 
-      
       {loading ? (
         <p className="mt-4 text-sm text-admin-muted">Đang tải dữ liệu...</p>
       ) : filtered.length === 0 ? (

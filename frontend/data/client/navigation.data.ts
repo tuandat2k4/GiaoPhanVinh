@@ -1,5 +1,5 @@
-import type { Category } from "@/api/categories";
-import type { Diocese } from "@/api/dioceses";
+import type { Category } from "@/services/api/categories";
+import type { Diocese } from "@/services/api/dioceses";
 
 export type NavItem = {
   label: string;
