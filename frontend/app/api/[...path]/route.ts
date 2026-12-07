@@ -17,6 +17,11 @@ const HOP_BY_HOP = new Set([
   "trailer",
 ]);
 
+const rewriteCookie = (cookie: string) =>
+  cookie
+    .replace(/;\s*Domain=[^;]*/gi, "")
+    .replace(/;\s*Path=[^;]*/gi, "; Path=/");
+
 const proxy = async (
   req: NextRequest,
   ctx: { params: Promise<{ path?: string[] }> },
@@ -51,7 +56,7 @@ const proxy = async (
     });
 
     for (const cookie of upstream.headers.getSetCookie()) {
-      outHeaders.append("set-cookie", cookie);
+      outHeaders.append("set-cookie", rewriteCookie(cookie));
     }
 
     return new NextResponse(upstream.body, {

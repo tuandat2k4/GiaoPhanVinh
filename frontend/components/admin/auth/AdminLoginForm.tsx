@@ -63,7 +63,7 @@ const AdminLoginForm = () => {
       });
 
       toast.success(`Đăng nhập thành công. Xin chào ${result.name}!`);
-      router.push("/admin");
+      router.replace("/admin");
       router.refresh();
     } catch (error) {
       toast.error(
