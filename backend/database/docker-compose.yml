@@ -18,7 +18,6 @@ services:
       timeout: 5s
       retries: 5
 
-  # Adminer - giao diện web xem database, giống cách bạn dùng cho Postgres
   adminer:
     image: adminer:latest
     container_name: gpv-adminer-mongo
